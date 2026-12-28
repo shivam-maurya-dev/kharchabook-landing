@@ -1,0 +1,5 @@
+# KharchaBook
+Free offline expense tracker app for Android by Shivam Maurya, full stack developer from Surat, India.
+Voice entry in Hindi, Hinglish, Gujarati and English. Wallets, budgets, goals, reports, lent and borrowed tracking. Data stays on the phone, no account needed.
+Website: https://kharchabook-landing.vercel.app/
+Download: https://github.com/shivam-maurya-dev/kharchabook/releases
